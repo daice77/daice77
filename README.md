@@ -1,5 +1,9 @@
 # Olaf Kupschina
 
+<img src="https://daice.net/images/olaf-avatar.webp" width="128" height="128" alt="Olaf Kupschina in profile against an orange sunset over a city skyline">
+
+**Dreamer|Creator|Thinker|Builder**
+
 I have written code since I was 8. Forty years of it, from Z80 assembler to agent swarms. The agents do the heavy work. People make the calls. I build the system in between.
 
 Brugg, Switzerland.
